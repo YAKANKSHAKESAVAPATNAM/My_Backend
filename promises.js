@@ -19,3 +19,9 @@ const MyPromises=new Promise((resolve,reject)=>{
     }
 });
 MyPromises.then((result)=>console.log("result:",result)).catch((error)=>console.log("error:",error));
+
+
+
+
+//SETUP BAKCEND
+//npm init -->TO START BACKEND 

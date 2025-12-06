@@ -71,7 +71,6 @@ eatfood();
 gotobed();
 
 //NESTED CALLBACK HELL
-
 function preparefood(CALLBACK){
     setTimeout(()=>{
         console.log("food is prepared");
